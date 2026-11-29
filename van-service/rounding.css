@@ -1,0 +1,32 @@
+/* ВАН-СЕРВИС — слой скруглений.
+   Вынесен из styles.css: те же правила, но в отдельном файле, чтобы
+   stylelint не считал их дублями селекторов (no-duplicate-selectors).
+   Порядок подключения важен: сразу после styles.css, до layout-*.css. */
+:root { --radius: 16px; }
+
+.btn { border-radius: 12px; }
+.btn-ghost { border-radius: 12px; }
+
+.eyebrow { border-radius: 999px; }
+
+.card { border-radius: var(--radius); }
+.features li { border-radius: var(--radius); }
+.steps li { border-radius: var(--radius); }
+.model { border-radius: var(--radius); overflow: hidden; }
+.model img { border-radius: 10px; }
+
+.table-wrap { border-radius: var(--radius); overflow: hidden; }
+
+.slide-visual img { border-radius: 18px; }
+.slide-note { border-radius: 0; }
+
+.form { border-radius: 20px; }
+input, select, textarea { border-radius: 10px; }
+
+.slider-btn { border-radius: 50%; }
+.dot { border-radius: 999px; }
+
+.stats-row { border-radius: 0; }
+.stat { border-radius: 0; }
+
+.site-footer { border-radius: 0; }

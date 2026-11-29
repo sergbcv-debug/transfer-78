@@ -1,0 +1,69 @@
+/* Первый экран: одно движение.
+   Часть 1 — свет под курсором (тихий, только на устройствах с мышью).
+   Часть 2 — появление текста при загрузке (по строкам, 4 шага).
+   При reduced-motion свет не создаётся, анимация выключается глобально
+   правилом в styles.css. Правила и замеры — DESIGN.md, «Первый экран». */
+
+.hero-light {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 620px;
+  height: 620px;
+  margin: -310px 0 0 -310px;
+  pointer-events: none;
+  opacity: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle,
+    rgba(168, 190, 226, .20) 0%,
+    rgba(168, 190, 226, .09) 44%,
+    rgba(168, 190, 226, 0) 68%);
+  transition: opacity .6s ease;
+  will-change: transform;
+}
+
+.hero-sixt:hover .hero-light {
+  opacity: 1;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero-sixt-kicker,
+.hero-sixt-text h1,
+.hero-sixt-lede,
+.hero-sixt-actions {
+  animation: hero-rise .62s cubic-bezier(.22, .68, .24, 1) both;
+}
+
+.hero-sixt-kicker {
+  animation-delay: .05s;
+}
+
+.hero-sixt-text h1 {
+  animation-delay: .13s;
+}
+
+.hero-sixt-lede {
+  animation-delay: .22s;
+}
+
+.hero-sixt-actions {
+  animation-delay: .3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-light {
+    display: none;
+  }
+}

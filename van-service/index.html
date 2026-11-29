@@ -6,9 +6,14 @@
 <title>Ремонт микроавтобусов — ВАН-СЕРВИС, Санкт-Петербург</title>
 <meta name="description" content="Демонстрационный лендинг автосервиса: ремонт микроавтобусов Fiat Ducato, Ford Transit, Mercedes Sprinter, Renault Master, ГАЗ Газель. Бренд вымышлен.">
 <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="rounding.css">
 <link rel="stylesheet" href="themes/premium.css">
 <link rel="stylesheet" href="layout-photo-card.css">
-<link rel="stylesheet" href="layout-sixt.css">
+<link rel="stylesheet" href="layout-sixt.css?v=20261129">
+<link rel="stylesheet" href="themes/dark-page.css">
+<link rel="stylesheet" href="themes/studio.css?v=20261129c">
+<link rel="stylesheet" href="hero-motion.css?v=20261129">
+<link rel="stylesheet" href="calc.css">
 </head>
 <body>
 <a class="skip" href="#top">К основному содержимому</a>
@@ -23,6 +28,7 @@
       <ul class="nav">
         <li><a href="#services">Услуги</a></li>
         <li><a href="#models">Марки</a></li>
+        <li><a href="#calc">Расчёт</a></li>
         <li><a href="#prices">Цены</a></li>
         <li><a href="#booking">Запись</a></li>
       </ul>
@@ -38,8 +44,9 @@
   <section class="hero-sixt" aria-labelledby="hero-title">
     <div class="wrap">
       <div class="hero-sixt-media">
-        <img src="assets/photos/van-studio-wide.jpg" width="2000" height="900"
-             alt="Микроавтобус в тёмной студии">
+        <img id="hero-img" src="assets/photos/hero-transit.jpg" width="2000" height="900"
+             alt="Синий микроавтобус в тёмной студии">
+        <script src="hero-rotate.js"></script>
         <div class="hero-sixt-text">
           <p class="hero-sixt-kicker">Санкт-Петербург · демонстрационный проект</p>
           <h1 id="hero-title">Ремонт микроавтобусов и лёгких грузовиков</h1>
@@ -78,6 +85,57 @@
       <li>Запчасти на месте</li>
     </ul>
   </section>
+<!-- калькулятор -->
+  <section id="calc" class="section" aria-labelledby="calc-title">
+    <div class="wrap">
+      <h2 id="calc-title">Посчитать стоимость</h2>
+      <p class="section-lede">Два шага: машина и работы. Сумма — ориентир по нашим расценкам,
+        точную называем после осмотра.</p>
+
+      <form class="calc" id="calc-form" novalidate>
+        <fieldset class="calc-step" data-step="1">
+          <legend class="calc-legend"><span class="calc-num" aria-hidden="true">1</span> Ваша машина</legend>
+          <div class="calc-options">
+            <label class="calc-option"><input type="radio" name="model" value="ducato" checked><span>Fiat Ducato</span></label>
+            <label class="calc-option"><input type="radio" name="model" value="transit"><span>Ford Transit</span></label>
+            <label class="calc-option"><input type="radio" name="model" value="sprinter"><span>Mercedes Sprinter</span></label>
+            <label class="calc-option"><input type="radio" name="model" value="master"><span>Renault Master</span></label>
+            <label class="calc-option"><input type="radio" name="model" value="boxer"><span>Peugeot Boxer</span></label>
+            <label class="calc-option"><input type="radio" name="model" value="jumper"><span>Citroen Jumper</span></label>
+            <label class="calc-option"><input type="radio" name="model" value="iveco"><span>IVECO Daily</span></label>
+            <label class="calc-option"><input type="radio" name="model" value="gazelle"><span>ГАЗ Газель</span></label>
+            <label class="calc-option"><input type="radio" name="model" value="other"><span>Другая модель</span></label>
+          </div>
+          <div class="calc-actions">
+            <button type="button" class="btn calc-next">Дальше: работы</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-step" data-step="2" hidden>
+          <legend class="calc-legend"><span class="calc-num" aria-hidden="true">2</span> Что нужно сделать</legend>
+          <div class="calc-options">
+            <label class="calc-option"><input type="checkbox" name="work" value="to"><span>ТО и расходники</span></label>
+            <label class="calc-option"><input type="checkbox" name="work" value="brakes"><span>Тормозная система</span></label>
+            <label class="calc-option"><input type="checkbox" name="work" value="suspension"><span>Подвеска и рулевое</span></label>
+            <label class="calc-option"><input type="checkbox" name="work" value="engine"><span>Двигатель</span></label>
+            <label class="calc-option"><input type="checkbox" name="work" value="electric"><span>Электрика</span></label>
+            <label class="calc-option"><input type="checkbox" name="work" value="body"><span>Кузов и покраска</span></label>
+            <label class="calc-option"><input type="checkbox" name="work" value="diag"><span>Диагностика</span></label>
+          </div>
+          <div class="calc-actions">
+            <button type="button" class="btn btn-ghost calc-back">Назад</button>
+            <button type="submit" class="btn">Показать расчёт</button>
+          </div>
+        </fieldset>
+
+        <div class="calc-result" id="calc-result" role="status" aria-live="polite" hidden></div>
+      </form>
+
+      <p class="calc-note" id="calc-note" hidden>Суммы демонстрационные: показывают логику
+        расчёта и не являются офертой.</p>
+    </div>
+  </section>
+
 <!-- услуги: каталог с ценами и сроком -->
   <section id="services" class="section" aria-labelledby="services-title">
     <div class="wrap">
@@ -128,6 +186,7 @@
           <p class="service-price">по запросу</p>
         </li>
       </ul>
+
     </div>
   </section>
 
@@ -160,13 +219,14 @@
       <h2 id="models-title">С какими машинами работаем</h2>
       <p class="section-lede">Если вашей модели нет в списке — позвоните: скорее всего, работали и с ней.</p>
       <ul class="models">
-        <li class="model"><img src="assets/ducato.jpg" width="600" height="400" loading="lazy" alt="Fiat Ducato"><p>Fiat Ducato</p></li>
-        <li class="model"><img src="assets/transit.jpg" width="600" height="400" loading="lazy" alt="Ford Transit"><p>Ford Transit</p></li>
-        <li class="model"><img src="assets/sprinter.jpg" width="600" height="400" loading="lazy" alt="Mercedes-Benz Sprinter"><p>Mercedes Sprinter</p></li>
-        <li class="model"><img src="assets/master.jpg" width="600" height="400" loading="lazy" alt="Renault Master"><p>Renault Master</p></li>
-        <li class="model"><img src="assets/boxer.jpg" width="600" height="400" loading="lazy" alt="Peugeot Boxer"><p>Peugeot Boxer</p></li>
-        <li class="model"><img src="assets/iveco.jpg" width="600" height="400" loading="lazy" alt="IVECO Daily"><p>IVECO Daily</p></li>
-        <li class="model"><img src="assets/gazelle-next.png" width="600" height="400" loading="lazy" alt="ГАЗ Газель Next"><p>ГАЗ Газель Next</p></li>
+        <li class="model"><img src="assets/photos/card-ducato.webp" width="900" height="600" loading="lazy" alt="Fiat Ducato"><p>Fiat Ducato</p></li>
+        <li class="model"><img src="assets/photos/card-transit.webp" width="900" height="600" loading="lazy" alt="Ford Transit"><p>Ford Transit</p></li>
+        <li class="model"><img src="assets/photos/card-sprinter.webp" width="900" height="600" loading="lazy" alt="Mercedes-Benz Sprinter"><p>Mercedes Sprinter</p></li>
+        <li class="model"><img src="assets/photos/card-master.webp" width="900" height="600" loading="lazy" alt="Renault Master"><p>Renault Master</p></li>
+        <li class="model"><img src="assets/photos/card-boxer.webp?v=2" width="900" height="600" loading="lazy" alt="Peugeot Boxer"><p>Peugeot Boxer</p></li>
+        <li class="model"><img src="assets/photos/card-iveco.webp?v=2" width="900" height="600" loading="lazy" alt="IVECO Daily"><p>IVECO Daily</p></li>
+        <li class="model"><img src="assets/photos/card-jumper.webp" width="900" height="600" loading="lazy" alt="Citroen Jumper"><p>Citroen Jumper</p></li>
+        <li class="model"><img src="assets/photos/card-gazelle.webp" width="900" height="600" loading="lazy" alt="ГАЗ Газель"><p>ГАЗ Газель</p></li>
       </ul>
     </div>
   </section>
@@ -236,9 +296,10 @@
             <option>Ford Transit</option>
             <option>Mercedes Sprinter</option>
             <option>Renault Master</option>
-            <option>Peugeot Boxer / Citroen Jumper</option>
+            <option>Peugeot Boxer</option>
+            <option>Citroen Jumper</option>
             <option>IVECO Daily</option>
-            <option>ГАЗ Газель / Газель Next</option>
+            <option>ГАЗ Газель</option>
             <option>Другая модель</option>
           </select>
         </div>
@@ -280,6 +341,7 @@
 </script>
 <script src="slider.js"></script>
 <script src="form.js"></script>
+<script src="calc.js"></script>
 
 <script>
   // быстрая запись: телефон переносится в основную форму
@@ -297,5 +359,6 @@
     });
   })();
 </script>
+<script src="hero-motion.js?v=20261129"></script>
 </body>
 </html>

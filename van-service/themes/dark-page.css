@@ -1,0 +1,97 @@
+/* Тёмный фон для всей страницы — вариант «как в первом экране».
+   Подключается после styles.css и themes/premium.css, перекрывает светлые блоки. */
+
+:root {
+  --page-bg: #232e3d;          /* основной тон, как фон первого экрана */
+  --page-bg-2: #1b2432;        /* чуть темнее для чередующихся секций */
+  --card-bg: #1d2735;          /* карточки, таблицы, формы */
+  --page-text: #ffffff;
+  --page-muted: #c9d4e2;
+  --page-line: rgba(255, 255, 255, .12);
+}
+
+html { background: var(--page-bg); }
+
+body {
+  background: var(--page-bg);
+  color: var(--page-text);
+}
+
+/* секции */
+.section { background: var(--page-bg); }
+.section-alt { background: var(--page-bg-2); }
+.section h2, .section-alt h2, .section h3, .section-alt h3 { color: #fff; }
+.section-lede { color: var(--page-muted); }
+
+/* список услуг */
+.service-list li { border-top: 1px solid var(--page-line); }
+.service-list h3 { color: #fff; }
+.service-list p { color: var(--page-muted); }
+.service-price { color: #fff; }
+
+/* марки машин */
+.models .model {
+  background: var(--card-bg);
+  border: 1px solid var(--page-line);
+  border-radius: 10px;
+}
+.models .model p { color: #fff; }
+
+/* фото из цеха: подпись больше не белая плашка */
+.photo-grid li {
+  background: var(--card-bg);
+  border: 1px solid var(--page-line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.photo-grid img { border: 0; }
+.photo-caption { color: #fff; }
+.photo-credit { color: var(--page-muted); }
+
+/* таблица тарифов */
+.table-wrap {
+  background: var(--card-bg);
+  border: 1px solid var(--page-line);
+}
+.table-wrap table { background: transparent; }
+.table-wrap caption { color: var(--page-muted); }
+.table-wrap th, .table-wrap td {
+  color: #fff;
+  border-color: var(--page-line);
+  background: transparent;
+}
+.table-wrap thead th { background: var(--page-bg-2); color: #fff; }
+.table-wrap tbody tr:nth-child(even) { background: rgba(255, 255, 255, .04); }
+
+/* полоса быстрой записи под первым экраном */
+.hero-strip { background: var(--page-bg-2); }
+.hero-strip-inner { background: var(--card-bg); border: 1px solid var(--page-line); }
+.hero-strip-title { color: #fff; }
+.hero-strip-label { color: var(--page-muted); }
+.hero-strip-form input {
+  background: #16202c;
+  border-color: var(--page-line);
+  color: #fff;
+}
+.hero-strip-form input::placeholder { color: #7d8b9d; }
+
+/* блок записи */
+.section-dark { background: var(--page-bg-2); }
+.form { background: var(--card-bg); }
+.form label { color: var(--page-text); }
+.form input, .form select, .form textarea {
+  background: #16202c;
+  border-color: var(--page-line);
+  color: #fff;
+}
+.form input::placeholder, .form textarea::placeholder { color: #7d8b9d; }
+.form-note, .hint { color: var(--page-muted); }
+.form-status.ok { color: #7ee2a8; }
+.form-status.err { color: #ff9b93; }
+.contacts dd { color: #fff; }
+
+/* подвал */
+.site-footer { background: #16202c; color: var(--page-muted); }
+
+/* подписи к фото: в layout-photo-card.css стоит color с !important */
+.photo-grid .photo-credit { color: #cbd6e4 !important; }

@@ -6,10 +6,10 @@
 }
 .hero-sixt-media::after {
   content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(5,11,22,.10) 0%, rgba(5,11,22,.25) 55%, rgba(5,11,22,.62) 100%),
-              linear-gradient(260deg, rgba(5,11,22,.45) 0%, rgba(5,11,22,.12) 55%, rgba(5,11,22,0) 100%);
+  background: linear-gradient(180deg, rgba(5,11,22,.10) 0%, rgba(5,11,22,.28) 55%, rgba(5,11,22,.66) 100%),
+              linear-gradient(260deg, rgba(5,11,22,.62) 0%, rgba(5,11,22,.34) 50%, rgba(5,11,22,0) 78%);
 }
-.hero-sixt-text { position: absolute; left: auto; right: 46px; bottom: 34px; z-index: 2; color: #fff; max-width: 560px; }
+.hero-sixt-text { position: absolute; left: auto; right: 46px; top: 72px; bottom: auto; z-index: 2; color: #fff; max-width: 560px; }
 .hero-sixt-kicker {
   text-transform: uppercase; letter-spacing: .12em; font-size: 12px;
   color: #ffc2c8; margin: 0 0 10px; font-weight: 700; text-shadow: 0 1px 8px rgba(0, 0, 0, .6);
@@ -33,10 +33,9 @@
 @media (max-width: 900px) {
   .hero-sixt { padding: 16px 0 20px; }
   .hero-sixt-media { background: #0d2145; }
-  .hero-sixt-media img { height: 250px; object-position: 8% 45%; border-radius: 14px 14px 0 0; }
+  .hero-sixt-media img { height: 250px; object-position: 30% 45%; border-radius: 14px 14px 0 0; }
   .hero-sixt-media::after { display: none; }
-  .hero-sixt-text { position: static; padding: 18px 16px 20px; max-width: none; }
-  .hero-sixt-text { left: auto; right: 18px; bottom: 20px; max-width: calc(100% - 36px); }
+  .hero-sixt-text { position: static; padding: 18px 16px 20px; max-width: calc(100% - 36px); }
   .hero-sixt-text h1 {
   text-shadow: 0 2px 14px rgba(0, 0, 0, .55); font-size: 26px; max-width: none; }
   .hero-sixt-lede { font-size: 15px; margin-bottom: 14px; }
@@ -56,7 +55,6 @@
 .hero-strip-form { display: flex; align-items: center; gap: 10px; flex: 1 1 380px; }
 .hero-strip-label {
   position: absolute; width: 1px; height: 1px; overflow: hidden;
-  clip: rect(0, 0, 0, 0);
   clip-path: inset(50%); white-space: nowrap;
 }
 .hero-strip-form input {

@@ -1,0 +1,166 @@
+/* Калькулятор стоимости: чипсы выбора, шаги, карточка результата.
+   Фон и цвета — из themes/studio.css, ничего своего не вводим. */
+
+.calc {
+  margin: 26px 0 0;
+}
+
+.calc-step {
+  border: 0;
+  padding: 0;
+  margin: 0 0 8px;
+  min-width: 0;
+}
+
+.calc-legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  padding: 0;
+  margin: 0 0 16px;
+}
+
+.calc-num {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.calc-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 22px;
+}
+
+.calc-option {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.calc-option input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.calc-option span {
+  display: inline-block;
+  padding: 11px 18px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, .05);
+  color: #eef3fa;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: background .15s ease, border-color .15s ease;
+}
+
+.calc-option:hover span {
+  border-color: rgba(255, 255, 255, .38);
+  background: rgba(255, 255, 255, .09);
+}
+
+.calc-option input:checked + span {
+  background: rgba(208, 2, 27, .22);
+  border-color: #ff6b7a;
+  color: #fff;
+}
+
+.calc-option input:focus-visible + span {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.calc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.calc-result {
+  margin: 26px 0 0;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .055);
+  max-width: 620px;
+}
+
+.calc-result:focus {
+  outline: none;
+}
+
+.calc-result:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.calc-sum {
+  margin: 0 0 6px;
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.calc-term {
+  margin: 0 0 14px;
+  color: #c7d2e2;
+  font-size: 16px;
+}
+
+.calc-list {
+  margin: 0 0 18px;
+  padding: 0 0 0 18px;
+  color: #dbe4f0;
+  font-size: 15px;
+}
+
+.calc-list li {
+  margin: 0 0 4px;
+}
+
+.calc-error {
+  margin: 0;
+  color: #ffb0b6;
+  font-weight: 700;
+}
+
+.calc-note {
+  margin: 16px 0 0;
+  color: #9fb0c4;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .calc-options {
+    gap: 8px;
+  }
+
+  .calc-option span {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .calc-result {
+    padding: 18px;
+  }
+}

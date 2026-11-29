@@ -1,0 +1,174 @@
+/* Фон всего сайта — как в первом экране, вокруг автомобиля.
+   Цвета сняты пипеткой с assets/photos/van-studio-wide.jpg:
+   верх #3B465C, низ #5C6A84, свет на полу #7889A7.
+   Подключается последним, поверх styles.css, premium.css и dark-page.css. */
+
+:root {
+  --page-bg: #3b465c;
+  --page-bg-2: #333d51;
+  --card-bg: rgba(255, 255, 255, .055);
+  --page-text: #ffffff;
+  --page-muted: #c7d2e2;
+  --page-line: rgba(255, 255, 255, .16);
+  --link-soft: #ffb0b6;        /* акцент для текста на тёмном: контраст 5,0 */
+}
+
+html {
+  background: #3b465c;
+}
+
+body {
+  background:
+    radial-gradient(120% 70% at 50% 82%, rgba(120, 137, 167, .55) 0%, rgba(120, 137, 167, 0) 62%),
+    linear-gradient(180deg, #3b465c 0%, #4a576f 55%, #5c6a84 100%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: var(--page-text);
+}
+
+/* секции пропускают фон страницы и лишь слегка тонируют его */
+.section,
+.section-alt,
+.section-dark,
+.hero-slider,
+.main,
+main {
+  background: transparent;
+}
+.section-alt { background: rgba(0, 0, 0, .16); }
+.section-dark { background: rgba(0, 0, 0, .3); }
+
+/* шапка: тёмная, полупрозрачная */
+.site-header {
+  background: rgba(41, 50, 66, .82);
+  border-bottom: 1px solid rgba(255, 255, 255, .12);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.logo,
+.nav a,
+.phone { color: #fff; }
+.logo-accent { color: #ff6b7a; }
+.nav a:hover { border-bottom-color: #ff6b7a; }
+
+/* текст */
+.section h2,
+.section-alt h2,
+.section h3,
+.section-alt h3,
+.section-dark h2,
+.section-dark h3 { color: #fff; }
+.section-lede,
+.section p,
+.section-alt p,
+.section-dark p { color: var(--page-muted); }
+a,
+.hl { color: var(--link-soft); }
+
+/* красный остаётся фоном кнопок, но не цветом текста.
+   Вторичная кнопка («Назад») — с заливкой: на прозрачном фоне она читалась
+   как отключённая (29.11.2026, DESIGN.md, «Кнопки»). */
+.btn-ghost {
+  border-color: rgba(255, 255, 255, .55);
+  color: #fff;
+  background: rgba(255, 255, 255, .1);
+}
+.btn-ghost:hover {
+  border-color: #fff;
+  color: #fff;
+  background: rgba(255, 255, 255, .18);
+}
+
+/* карточки: тонкая стеклянная поверхность вместо белых плашек */
+.model,
+.features li,
+.steps li,
+.photo-grid li,
+.table-wrap,
+.form,
+.hero-strip-inner,
+.slide {
+  background: var(--card-bg);
+  border: 1px solid var(--page-line);
+}
+.model p,
+.features li strong,
+.steps li strong { color: #fff; }
+.model img { background: transparent; }
+
+/* первый экран: без светлой подложки */
+.hero-sixt { background: transparent; }
+.hero-sixt-media { box-shadow: 0 30px 70px rgba(11, 16, 24, .45); }
+
+/* плашки-надписи: светлый текст на них не должен уходить в приглушённый */
+.section .eyebrow,
+.section-alt .eyebrow,
+.section-dark .eyebrow { background: rgba(255, 255, 255, .14); color: #fff; }
+.section-dark .eyebrow.eyebrow-light,
+.eyebrow.eyebrow-light { background: var(--accent); color: #fff; }
+
+/* полоса преимуществ: раньше был почти чёрный #0b1b3a, не из палитры снимка */
+.trust-strip { background: rgba(0, 0, 0, .22); }
+
+/* марки: без плашек, рамок и масок — у снимков прозрачный фон (card-*.webp) */
+.models .model {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+.models .model img {
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+.models .model p { margin-top: 4px; }
+
+/* подвал */
+.site-footer {
+  background: #2a3342;
+  color: var(--page-muted);
+}
+.site-footer a { color: #fff; }
+
+/* шапка на телефоне и планшете (до 900px): меню под логотипом,
+   кнопка «Оставить заявку» скрыта — иначе шапка раздувается до трёх рядов */
+@media (max-width: 900px) {
+  .header-inner {
+    gap: 10px 16px;
+    padding: 12px 0;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+
+  .logo-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    gap: 16px;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  /* на телефоне кнопка в шапке не влезает в строку и раздувает её до трёх рядов;
+     запись есть и в первом экране, и в полосе под ним, и в блоке «Запись» */
+  .header-inner .phone {
+    display: none;
+  }
+
+  /* кадр первого экрана: под ним лежит тёмная плашка #0d2145 из старой палитры,
+     на градиенте «студии» она читается как чужой блок. По правилам темы —
+     полупрозрачное затемнение. */
+  .hero-sixt-media {
+    background: rgba(0, 0, 0, .28);
+  }
+}
