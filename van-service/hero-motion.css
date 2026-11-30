@@ -46,6 +46,20 @@
   animation: hero-rise .62s cubic-bezier(.22, .68, .24, 1) both;
 }
 
+/* Заголовок с SplitText: CSS-анимация блока снимается только когда JS реально
+   загрузил библиотеки (класс js-split ставится в <head>). Без JS и при
+   reduced-motion работает прежняя анимация/статичный вид. */
+@media (prefers-reduced-motion: no-preference) {
+  .js-split .hero-sixt-text h1 {
+    animation: none;
+    opacity: 0;
+  }
+
+  .js-split .hero-sixt-text h1.split-done {
+    opacity: 1;
+  }
+}
+
 .hero-sixt-kicker {
   animation-delay: .05s;
 }
