@@ -59,8 +59,8 @@ a:hover { color: var(--accent-dark); }
 .logo-mark { display: inline-grid; place-items: center; width: 42px; height: 42px; background: var(--accent); color: #fff; font-size: 17px; font-weight: 900; }
 .logo-accent { color: var(--accent); }
 .nav { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
-.nav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 15px; padding: 6px 0; border-bottom: 2px solid transparent; }
-.nav a:hover { border-bottom-color: var(--accent); }
+.nav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 15px; padding: 6px 0; }
+.nav a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-skip-ink: none; }
 .phone { margin-left: auto; font-weight: 900; font-size: 18px; text-decoration: none; color: var(--ink); white-space: nowrap; }
 .phone:hover { color: var(--accent); }
 

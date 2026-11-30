@@ -16,10 +16,11 @@
   var i = 0;
 
   // ручной выбор для проверки: ?hero=jumper
-  var m = location.search.match(/[?&]hero=([a-z]+)/i);
-  if (m) {
+  var hero = new URLSearchParams(location.search).get('hero');
+  if (hero) {
+    var want = hero.toLowerCase();
     for (var k = 0; k < shots.length; k++) {
-      if (shots[k].src.indexOf('hero-' + m[1].toLowerCase()) !== -1) { i = k; break; }
+      if (shots[k].src.indexOf('hero-' + want) !== -1) { i = k; break; }
     }
   } else {
     i = Math.floor(Math.random() * shots.length);
