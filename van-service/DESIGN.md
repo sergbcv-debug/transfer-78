@@ -277,3 +277,36 @@ reduced-motion        слов 0, animation-name: none, opacity 1
 axe                   0 · links.py · review.py — без замечаний
 ```
 
+
+## Меню: подчёркивание ссылки (30.11.2026)
+
+Раньше подчёркивание при наведении рисовалось рамкой блока
+(`border-bottom: 2px solid transparent` → при hover цвет `--accent`).
+Находка `legacy-scan` (Modern Web Guidance): так делать не надо — линия
+привязана к краю блока, а не к тексту, и добавляет 2 px к высоте ссылки.
+
+Стало (`styles.css`):
+
+```
+.nav a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+  text-decoration-skip-ink: none;   /* линия не рвётся на «у», «р», «д» */
+}
+```
+
+Замеры (Chrome, 1366 px):
+
+```
+                     было (рамка)   стало (text-decoration)
+высота ссылки             34 px            32 px
+высота строки меню        26,3 px          26,3 px  (не изменилась)
+шапка                     74 px            74 px
+линия под текстом         ~6 px            ~6 px  (визуально то же место)
+переполнение, axe         0                0
+```
+
+Правило: подчёркивание у ссылок — `text-decoration`; `border-bottom`
+остаётся только для настоящих границ блоков (карточки, таблицы, панели).
