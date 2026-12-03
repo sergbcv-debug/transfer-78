@@ -1,0 +1,71 @@
+/* Марки: карточки-ссылки и фильтр прайса по выбранной модели */
+
+.model-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: transform .16s ease;
+}
+
+.model-link:hover { transform: translateY(-3px); }
+
+.model-link:focus-visible {
+  outline: 3px solid #e5484d;
+  outline-offset: 4px;
+}
+
+.models .model p { transition: color .16s ease; }
+.model-link:hover p { color: #ff9296; }
+
+/* панель над прайсом */
+.services-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 0;
+  padding: 11px 14px;
+  border-left: 3px solid #e5484d;
+  border-radius: 0 10px 10px 0;
+  background: rgba(229, 72, 77, .12);
+  font-size: 15px;
+  color: #eef3fa;
+}
+
+.services-filter[hidden] { display: none; }
+
+.services-filter b { color: #fff; }
+
+.services-filter-reset {
+  padding: 0;
+  border: 0;
+  border-bottom: 1px dashed currentcolor;
+  background: none;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffb0b6;
+  cursor: pointer;
+}
+
+.services-filter-reset:focus-visible {
+  outline: 2px solid #e5484d;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* показ одной колонки */
+#services.has-filter .service-table thead th:not(.is-col, :first-child),
+#services.has-filter .service-table td:not(.is-col) { display: none; }
+
+#services.has-filter .service-table { max-width: 760px; }
+
+#services.has-filter .service-table thead th.is-col { color: #fff; }
+
+#services.has-filter .service-table .is-col { background: rgba(229, 72, 77, .1); }
+
+#services.has-filter .service-table td.is-col {
+  width: 160px;
+  font-weight: 700;
+}

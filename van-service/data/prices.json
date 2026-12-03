@@ -1,0 +1,795 @@
+{
+ "source": "https://docs.google.com/spreadsheets/d/1Qm7NfiUObc7TJEuBOmuyR3h5_W40pJPzUIXWA6rCBLo/pub?output=csv",
+ "fetched": "2026-12-03",
+ "models": [
+  "Fiat Ducato",
+  "Ford Transit",
+  "Iveco Daily",
+  "Mers Sprinter",
+  "Pegeot Boxer",
+  "Renault Master"
+ ],
+ "sections": [
+  {
+   "title": "Двигатель",
+   "items": [
+    {
+     "name": "Капремонт двигателя",
+     "prices": {
+      "Fiat Ducato": "45000",
+      "Ford Transit": "45000",
+      "Iveco Daily": "45000",
+      "Mers Sprinter": "45000",
+      "Pegeot Boxer": "45000",
+      "Renault Master": "45000"
+     }
+    },
+    {
+     "name": "Замена головки блока",
+     "prices": {
+      "Fiat Ducato": "20000",
+      "Ford Transit": "20000",
+      "Iveco Daily": "20000",
+      "Mers Sprinter": "20000",
+      "Pegeot Boxer": "20000",
+      "Renault Master": "20000"
+     }
+    },
+    {
+     "name": "Замена масляного насоса(пер./задн.)",
+     "prices": {
+      "Fiat Ducato": "7000",
+      "Ford Transit": "4400/6600",
+      "Iveco Daily": "9000",
+      "Mers Sprinter": "",
+      "Pegeot Boxer": "",
+      "Renault Master": ""
+     }
+    },
+    {
+     "name": "Замена шкива коленвала",
+     "prices": {
+      "Fiat Ducato": "1500",
+      "Ford Transit": "1500",
+      "Iveco Daily": "1500",
+      "Mers Sprinter": "1500",
+      "Pegeot Boxer": "1500",
+      "Renault Master": "1500"
+     }
+    },
+    {
+     "name": "Замена цепи ГРМ",
+     "prices": {
+      "Fiat Ducato": "нет",
+      "Ford Transit": "10000",
+      "Iveco Daily": "нет",
+      "Mers Sprinter": "10000",
+      "Pegeot Boxer": "10000",
+      "Renault Master": "10000"
+     }
+    },
+    {
+     "name": "Замена ремня ГРМ",
+     "prices": {
+      "Fiat Ducato": "6000",
+      "Ford Transit": "нет",
+      "Iveco Daily": "6000",
+      "Mers Sprinter": "нет",
+      "Pegeot Boxer": "нет",
+      "Renault Master": "нет"
+     }
+    },
+    {
+     "name": "Замена турбины",
+     "prices": {
+      "Fiat Ducato": "5000",
+      "Ford Transit": "5000",
+      "Iveco Daily": "5000",
+      "Mers Sprinter": "5000",
+      "Pegeot Boxer": "5000",
+      "Renault Master": "5000"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Коробка передач",
+   "items": [
+    {
+     "name": "Замена МКПП",
+     "prices": {
+      "Fiat Ducato": "7000",
+      "Ford Transit": "6000",
+      "Iveco Daily": "6000",
+      "Mers Sprinter": "6000",
+      "Pegeot Boxer": "7000",
+      "Renault Master": "7000"
+     }
+    },
+    {
+     "name": "Замена сцепления",
+     "prices": {
+      "Fiat Ducato": "7000",
+      "Ford Transit": "6000",
+      "Iveco Daily": "6000",
+      "Mers Sprinter": "6000",
+      "Pegeot Boxer": "7000",
+      "Renault Master": "7000"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Рулевое управление",
+   "items": [
+    {
+     "name": "Ремонт рулевой рейки",
+     "prices": {
+      "Fiat Ducato": "7000",
+      "Ford Transit": "7000",
+      "Iveco Daily": "7000",
+      "Mers Sprinter": "7000",
+      "Pegeot Boxer": "7000",
+      "Renault Master": "7000"
+     }
+    },
+    {
+     "name": "Снятие и установка рулевой рейки",
+     "prices": {
+      "Fiat Ducato": "3500",
+      "Ford Transit": "3500",
+      "Iveco Daily": "3500",
+      "Mers Sprinter": "3500",
+      "Pegeot Boxer": "3500",
+      "Renault Master": "3500"
+     }
+    },
+    {
+     "name": "Замена насоса гидроусилителя руля (ГУР)",
+     "prices": {
+      "Fiat Ducato": "2500",
+      "Ford Transit": "2500",
+      "Iveco Daily": "2500",
+      "Mers Sprinter": "2500",
+      "Pegeot Boxer": "2500",
+      "Renault Master": "2500"
+     }
+    },
+    {
+     "name": "Замена рулевой тяги",
+     "prices": {
+      "Fiat Ducato": "1000",
+      "Ford Transit": "1000",
+      "Iveco Daily": "1000",
+      "Mers Sprinter": "1000",
+      "Pegeot Boxer": "1000",
+      "Renault Master": "1000"
+     }
+    },
+    {
+     "name": "Замена рулевого наконечника",
+     "prices": {
+      "Fiat Ducato": "500",
+      "Ford Transit": "500",
+      "Iveco Daily": "500",
+      "Mers Sprinter": "500",
+      "Pegeot Boxer": "500",
+      "Renault Master": "500"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Тормозная система",
+   "items": [
+    {
+     "name": "Замена колодок с чисткой и смазкой направляющих суппорта",
+     "prices": {
+      "Fiat Ducato": "1000",
+      "Ford Transit": "1000",
+      "Iveco Daily": "1000",
+      "Mers Sprinter": "1000",
+      "Pegeot Boxer": "1000",
+      "Renault Master": "1000"
+     }
+    },
+    {
+     "name": "Замена дисков",
+     "prices": {
+      "Fiat Ducato": "1000",
+      "Ford Transit": "2500",
+      "Iveco Daily": "1000",
+      "Mers Sprinter": "1000",
+      "Pegeot Boxer": "1000",
+      "Renault Master": "1000"
+     }
+    },
+    {
+     "name": "Ремонт суппорта",
+     "prices": {
+      "Fiat Ducato": "1500",
+      "Ford Transit": "1500",
+      "Iveco Daily": "1500",
+      "Mers Sprinter": "1500",
+      "Pegeot Boxer": "1500",
+      "Renault Master": "1500"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Система охлаждения",
+   "items": [
+    {
+     "name": "Ремонт и замена радиатора охлаждения",
+     "prices": {
+      "Fiat Ducato": "4000",
+      "Ford Transit": "3000",
+      "Iveco Daily": "3000",
+      "Mers Sprinter": "3000",
+      "Pegeot Boxer": "4000",
+      "Renault Master": "4000"
+     }
+    },
+    {
+     "name": "Ремонт и замена радиатора печки",
+     "prices": {
+      "Fiat Ducato": "10000",
+      "Ford Transit": "10000",
+      "Iveco Daily": "10000",
+      "Mers Sprinter": "10000",
+      "Pegeot Boxer": "10000",
+      "Renault Master": "10000"
+     }
+    },
+    {
+     "name": "Замена помпы (ГРМ снят)",
+     "prices": {
+      "Fiat Ducato": "2000",
+      "Ford Transit": "4000",
+      "Iveco Daily": "2000",
+      "Mers Sprinter": "2500",
+      "Pegeot Boxer": "2500",
+      "Renault Master": "2000"
+     }
+    },
+    {
+     "name": "Замена термостата",
+     "prices": {
+      "Fiat Ducato": "1500",
+      "Ford Transit": "1500",
+      "Iveco Daily": "1500",
+      "Mers Sprinter": "1500",
+      "Pegeot Boxer": "1500",
+      "Renault Master": "1500"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Подвеска",
+   "items": [
+    {
+     "name": "Диагностика подвески",
+     "prices": {
+      "Fiat Ducato": "бесплатно",
+      "Ford Transit": "бесплатно",
+      "Iveco Daily": "бесплатно",
+      "Mers Sprinter": "бесплатно",
+      "Pegeot Boxer": "бесплатно",
+      "Renault Master": "бесплатно"
+     }
+    },
+    {
+     "name": "Замена шаровой",
+     "prices": {
+      "Fiat Ducato": "1000",
+      "Ford Transit": "1500",
+      "Iveco Daily": "1500",
+      "Mers Sprinter": "1500",
+      "Pegeot Boxer": "1000",
+      "Renault Master": "1500"
+     }
+    },
+    {
+     "name": "Замена подшипника ступицы",
+     "prices": {
+      "Fiat Ducato": "2000",
+      "Ford Transit": "2000",
+      "Iveco Daily": "2000",
+      "Mers Sprinter": "2000",
+      "Pegeot Boxer": "2000",
+      "Renault Master": "2000"
+     }
+    },
+    {
+     "name": "Замена шруса",
+     "prices": {
+      "Fiat Ducato": "1500",
+      "Ford Transit": "1500",
+      "Iveco Daily": "1500",
+      "Mers Sprinter": "1500",
+      "Pegeot Boxer": "1500",
+      "Renault Master": "1500"
+     }
+    },
+    {
+     "name": "Замена передних амортизаторов",
+     "prices": {
+      "Fiat Ducato": "2000",
+      "Ford Transit": "2000",
+      "Iveco Daily": "2000",
+      "Mers Sprinter": "2000",
+      "Pegeot Boxer": "2000",
+      "Renault Master": "2000"
+     }
+    },
+    {
+     "name": "Замена рессор",
+     "prices": {
+      "Fiat Ducato": "1500",
+      "Ford Transit": "1500",
+      "Iveco Daily": "1500",
+      "Mers Sprinter": "1500",
+      "Pegeot Boxer": "1500",
+      "Renault Master": "1500"
+     }
+    },
+    {
+     "name": "Замена пружин",
+     "prices": {
+      "Fiat Ducato": "2000",
+      "Ford Transit": "2000",
+      "Iveco Daily": "2000",
+      "Mers Sprinter": "2000",
+      "Pegeot Boxer": "2000",
+      "Renault Master": "2000"
+     }
+    },
+    {
+     "name": "с",
+     "prices": {
+      "Fiat Ducato": "1500",
+      "Ford Transit": "1500",
+      "Iveco Daily": "1500",
+      "Mers Sprinter": "1500",
+      "Pegeot Boxer": "1500",
+      "Renault Master": "1500"
+     }
+    },
+    {
+     "name": "Замена сайлентблоков рычагов(рычаг снят)",
+     "prices": {
+      "Fiat Ducato": "500",
+      "Ford Transit": "500",
+      "Iveco Daily": "500",
+      "Mers Sprinter": "500",
+      "Pegeot Boxer": "500",
+      "Renault Master": "500"
+     }
+    },
+    {
+     "name": "Замена опорного подшипника",
+     "prices": {
+      "Fiat Ducato": "2000",
+      "Ford Transit": "2000",
+      "Iveco Daily": "2000",
+      "Mers Sprinter": "2000",
+      "Pegeot Boxer": "2000",
+      "Renault Master": "2000"
+     }
+    },
+    {
+     "name": "Ремонт карданов",
+     "prices": {
+      "Fiat Ducato": "от 1000",
+      "Ford Transit": "от 1000",
+      "Iveco Daily": "от 1000",
+      "Mers Sprinter": "от 1000",
+      "Pegeot Boxer": "от 1000",
+      "Renault Master": "от 1000"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Выхлопная система",
+   "items": [
+    {
+     "name": "Ремонт и замена глушителя",
+     "prices": {
+      "Fiat Ducato": "от 1500",
+      "Ford Transit": "от 1500",
+      "Iveco Daily": "от 1500",
+      "Mers Sprinter": "от 1500",
+      "Pegeot Boxer": "от 1500",
+      "Renault Master": "от 1500"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Электрика",
+   "items": [
+    {
+     "name": "Ремонт электрики",
+     "prices": {
+      "Fiat Ducato": "от 500",
+      "Ford Transit": "от 500",
+      "Iveco Daily": "от 500",
+      "Mers Sprinter": "от 500",
+      "Pegeot Boxer": "от 500",
+      "Renault Master": "от 500"
+     }
+    },
+    {
+     "name": "Ремонт и замена стартера",
+     "prices": {
+      "Fiat Ducato": "от 1500",
+      "Ford Transit": "от 1500",
+      "Iveco Daily": "от 1500",
+      "Mers Sprinter": "от 1500",
+      "Pegeot Boxer": "от 1500",
+      "Renault Master": "от 1500"
+     }
+    },
+    {
+     "name": "Ремонт генератора",
+     "prices": {
+      "Fiat Ducato": "от 1500",
+      "Ford Transit": "от 1500",
+      "Iveco Daily": "от 1500",
+      "Mers Sprinter": "от 1500",
+      "Pegeot Boxer": "от 1500",
+      "Renault Master": "от 1500"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Автостекла",
+   "items": [
+    {
+     "name": "Замена стёкол",
+     "prices": {
+      "Fiat Ducato": "2000",
+      "Ford Transit": "2000",
+      "Iveco Daily": "2000",
+      "Mers Sprinter": "2000",
+      "Pegeot Boxer": "2000",
+      "Renault Master": "2000"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Техобслуживание",
+   "items": [
+    {
+     "name": "Замена масла в двигателе",
+     "prices": {
+      "Fiat Ducato": "600",
+      "Ford Transit": "600",
+      "Iveco Daily": "600",
+      "Mers Sprinter": "600",
+      "Pegeot Boxer": "600",
+      "Renault Master": "600"
+     }
+    },
+    {
+     "name": "Замена масла в коробке передач",
+     "prices": {
+      "Fiat Ducato": "500",
+      "Ford Transit": "500",
+      "Iveco Daily": "500",
+      "Mers Sprinter": "500",
+      "Pegeot Boxer": "500",
+      "Renault Master": "500"
+     }
+    },
+    {
+     "name": "Замена тормозной жидкости",
+     "prices": {
+      "Fiat Ducato": "1000",
+      "Ford Transit": "1000",
+      "Iveco Daily": "1000",
+      "Mers Sprinter": "1000",
+      "Pegeot Boxer": "1000",
+      "Renault Master": "1000"
+     }
+    },
+    {
+     "name": "Замена антифриза",
+     "prices": {
+      "Fiat Ducato": "1000",
+      "Ford Transit": "1000",
+      "Iveco Daily": "1000",
+      "Mers Sprinter": "1000",
+      "Pegeot Boxer": "1000",
+      "Renault Master": "1000"
+     }
+    },
+    {
+     "name": "Замена воздушного фильтра",
+     "prices": {
+      "Fiat Ducato": "200",
+      "Ford Transit": "200",
+      "Iveco Daily": "200",
+      "Mers Sprinter": "200",
+      "Pegeot Boxer": "200",
+      "Renault Master": "200"
+     }
+    },
+    {
+     "name": "Замена топливного фильтра",
+     "prices": {
+      "Fiat Ducato": "500",
+      "Ford Transit": "500",
+      "Iveco Daily": "500",
+      "Mers Sprinter": "500",
+      "Pegeot Boxer": "500",
+      "Renault Master": "500"
+     }
+    },
+    {
+     "name": "Замена салонного фильтра",
+     "prices": {
+      "Fiat Ducato": "200",
+      "Ford Transit": "200",
+      "Iveco Daily": "200",
+      "Mers Sprinter": "200",
+      "Pegeot Boxer": "200",
+      "Renault Master": "200"
+     }
+    },
+    {
+     "name": "Замена антифриза",
+     "prices": {
+      "Fiat Ducato": "1000",
+      "Ford Transit": "1000",
+      "Iveco Daily": "1000",
+      "Mers Sprinter": "1000",
+      "Pegeot Boxer": "1000",
+      "Renault Master": "1000"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Кузовные работы (замена)",
+   "items": [
+    {
+     "name": "Бампер",
+     "prices": {
+      "Fiat Ducato": "от 1500",
+      "Ford Transit": "от 1500",
+      "Iveco Daily": "от 1500",
+      "Mers Sprinter": "от 1500",
+      "Pegeot Boxer": "от 1500",
+      "Renault Master": "от 1500"
+     }
+    },
+    {
+     "name": "Крыло съемное",
+     "prices": {
+      "Fiat Ducato": "от 1000",
+      "Ford Transit": "от 1000",
+      "Iveco Daily": "от 1000",
+      "Mers Sprinter": "от 1000",
+      "Pegeot Boxer": "от 1000",
+      "Renault Master": "от 1000"
+     }
+    },
+    {
+     "name": "Крыло сварное",
+     "prices": {
+      "Fiat Ducato": "От 2500",
+      "Ford Transit": "От 2500",
+      "Iveco Daily": "от 2500",
+      "Mers Sprinter": "от 2500",
+      "Pegeot Boxer": "от 2500",
+      "Renault Master": "от 2500"
+     }
+    },
+    {
+     "name": "Крыло заднее пенка",
+     "prices": {
+      "Fiat Ducato": "От 5000",
+      "Ford Transit": "От 5000",
+      "Iveco Daily": "от 5000",
+      "Mers Sprinter": "от 5000",
+      "Pegeot Boxer": "от 5000",
+      "Renault Master": "от 5000"
+     }
+    },
+    {
+     "name": "Крыло заднее с усилителями",
+     "prices": {
+      "Fiat Ducato": "От 20000",
+      "Ford Transit": "От 20000",
+      "Iveco Daily": "от 20000",
+      "Mers Sprinter": "от 20000",
+      "Pegeot Boxer": "от 20000",
+      "Renault Master": "от 20000"
+     }
+    },
+    {
+     "name": "Дверь",
+     "prices": {
+      "Fiat Ducato": "От 2000",
+      "Ford Transit": "От 2000",
+      "Iveco Daily": "от 2000",
+      "Mers Sprinter": "от 2000",
+      "Pegeot Boxer": "от 2000",
+      "Renault Master": "от 2000"
+     }
+    },
+    {
+     "name": "Дверь багажника",
+     "prices": {
+      "Fiat Ducato": "От 2000",
+      "Ford Transit": "От 2000",
+      "Iveco Daily": "от 2000",
+      "Mers Sprinter": "от 2000",
+      "Pegeot Boxer": "от 2000",
+      "Renault Master": "от 2000"
+     }
+    },
+    {
+     "name": "Крышка багажника",
+     "prices": {
+      "Fiat Ducato": "От 1000",
+      "Ford Transit": "От 1000",
+      "Iveco Daily": "от 1000",
+      "Mers Sprinter": "от 1000",
+      "Pegeot Boxer": "от 1000",
+      "Renault Master": "от 1000"
+     }
+    },
+    {
+     "name": "Передняя панель сварная",
+     "prices": {
+      "Fiat Ducato": "От 7000",
+      "Ford Transit": "От 7000",
+      "Iveco Daily": "от 7000",
+      "Mers Sprinter": "от 7000",
+      "Pegeot Boxer": "от 7000",
+      "Renault Master": "от 7000"
+     }
+    },
+    {
+     "name": "Передняя панель съемная",
+     "prices": {
+      "Fiat Ducato": "От 5000",
+      "Ford Transit": "От 5000",
+      "Iveco Daily": "от 5000",
+      "Mers Sprinter": "от 5000",
+      "Pegeot Boxer": "от 5000",
+      "Renault Master": "от 5000"
+     }
+    },
+    {
+     "name": "Капот",
+     "prices": {
+      "Fiat Ducato": "от 1000",
+      "Ford Transit": "от 1000",
+      "Iveco Daily": "от 1000",
+      "Mers Sprinter": "от 1000",
+      "Pegeot Boxer": "от 1000",
+      "Renault Master": "от 1000"
+     }
+    },
+    {
+     "name": "Порог накладка внешняя",
+     "prices": {
+      "Fiat Ducato": "От 4000",
+      "Ford Transit": "От 4000",
+      "Iveco Daily": "от 4000",
+      "Mers Sprinter": "от 4000",
+      "Pegeot Boxer": "от 4000",
+      "Renault Master": "от 4000"
+     }
+    },
+    {
+     "name": "Салон",
+     "prices": {
+      "Fiat Ducato": "От 5000",
+      "Ford Transit": "От 5000",
+      "Iveco Daily": "от 5000",
+      "Mers Sprinter": "от 5000",
+      "Pegeot Boxer": "от 5000",
+      "Renault Master": "от 5000"
+     }
+    },
+    {
+     "name": "Локер",
+     "prices": {
+      "Fiat Ducato": "От 500",
+      "Ford Transit": "От 500",
+      "Iveco Daily": "от 500",
+      "Mers Sprinter": "от 500",
+      "Pegeot Boxer": "от 500",
+      "Renault Master": "от 500"
+     }
+    },
+    {
+     "name": "Зеркало боковое",
+     "prices": {
+      "Fiat Ducato": "От 500",
+      "Ford Transit": "От 500",
+      "Iveco Daily": "от 500",
+      "Mers Sprinter": "от 500",
+      "Pegeot Boxer": "от 500",
+      "Renault Master": "от 500"
+     }
+    },
+    {
+     "name": "Крыша",
+     "prices": {
+      "Fiat Ducato": "От 15000",
+      "Ford Transit": "От 15000",
+      "Iveco Daily": "от 15000",
+      "Mers Sprinter": "от 15000",
+      "Pegeot Boxer": "от 15000",
+      "Renault Master": "от 15000"
+     }
+    },
+    {
+     "name": "Лонжерон",
+     "prices": {
+      "Fiat Ducato": "От 5000",
+      "Ford Transit": "От 5000",
+      "Iveco Daily": "от 5000",
+      "Mers Sprinter": "от 5000",
+      "Pegeot Boxer": "от 5000",
+      "Renault Master": "от 5000"
+     }
+    },
+    {
+     "name": "Фара, фонарь",
+     "prices": {
+      "Fiat Ducato": "От 500",
+      "Ford Transit": "От 500",
+      "Iveco Daily": "от 500",
+      "Mers Sprinter": "от 500",
+      "Pegeot Boxer": "от 500",
+      "Renault Master": "от 500"
+     }
+    },
+    {
+     "name": "Любой металлический элемент",
+     "prices": {
+      "Fiat Ducato": "От 500",
+      "Ford Transit": "От 500",
+      "Iveco Daily": "от 500",
+      "Mers Sprinter": "от 500",
+      "Pegeot Boxer": "от 500",
+      "Renault Master": "от 500"
+     }
+    },
+    {
+     "name": "Бампер",
+     "prices": {
+      "Fiat Ducato": "От 500",
+      "Ford Transit": "От 500",
+      "Iveco Daily": "от 500",
+      "Mers Sprinter": "от 500",
+      "Pegeot Boxer": "от 500",
+      "Renault Master": "от 500"
+     }
+    },
+    {
+     "name": "Полная покраска автомобиля",
+     "prices": {
+      "Fiat Ducato": "от 30000",
+      "Ford Transit": "от 30000",
+      "Iveco Daily": "от 30000",
+      "Mers Sprinter": "от 30000",
+      "Pegeot Boxer": "от 30000",
+      "Renault Master": "от 30000"
+     }
+    }
+   ]
+  }
+ ]
+}

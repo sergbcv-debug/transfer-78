@@ -11,6 +11,9 @@
   --page-muted: #c7d2e2;
   --page-line: rgba(255, 255, 255, .16);
   --link-soft: #ffb0b6;        /* акцент для текста на тёмном: контраст 5,0 */
+  --accent: #d0021b;           /* акцент темы — красный квиза, оранжевого нет */
+  --accent-dark: #b00116;
+  --accent-soft: #ffc2c8;
 }
 
 html {
@@ -47,7 +50,10 @@ main {
 }
 .logo,
 .nav a,
-.phone { color: #fff; }
+.phone,
+.header-phone { color: #fff; }
+.header-phone:hover { color: #ff6b7a; }
+.header-phone svg { stroke: currentColor; }
 .logo-accent { color: #ff6b7a; }
 .nav a:hover { border-bottom-color: #ff6b7a; }
 
@@ -131,6 +137,19 @@ a,
 }
 .site-footer a { color: #fff; }
 
+/* шапка: телефон и «избранное» сразу после кнопки, без разрыва справа
+   (после объединения «Марки/цены» в меню стало на пункт меньше) */
+@media (min-width: 901px) {
+  /* меню слева, кнопка с телефоном и «избранным» — справа */
+  .header-inner .phone {
+    margin-left: auto;
+  }
+
+  .header-inner .header-phone {
+    margin-left: 4px;
+  }
+}
+
 /* шапка на телефоне и планшете (до 900px): меню под логотипом,
    кнопка «Оставить заявку» скрыта — иначе шапка раздувается до трёх рядов */
 @media (max-width: 900px) {
@@ -172,3 +191,4 @@ a,
     background: rgba(0, 0, 0, .28);
   }
 }
+

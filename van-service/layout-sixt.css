@@ -1,46 +1,48 @@
-/* Первый экран в стиле Sixt: фото с текстом поверх */
-.hero-sixt { background: #0b1b3a; padding: 26px 0 30px; }
-.hero-sixt-media { position: relative; border-radius: 18px; overflow: hidden; }
-.hero-sixt-media img {
-  width: 100%; height: 560px; object-fit: cover; object-position: 0% 50%; display: block;
+/* Первый экран: фон фото растянут на весь блок, заголовок на нём */
+.hero-sixt { background: #0b1b3a; padding: 22px 0 26px; }
+
+.hero-sixt-media {
+  position: relative; border-radius: 18px; overflow: hidden; background: #293241;
 }
-.hero-sixt-media::after {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(5,11,22,.10) 0%, rgba(5,11,22,.28) 55%, rgba(5,11,22,.66) 100%),
-              linear-gradient(260deg, rgba(5,11,22,.62) 0%, rgba(5,11,22,.34) 50%, rgba(5,11,22,0) 78%);
+.hero-sixt-photo { position: relative; height: 700px; overflow: hidden; }
+.hero-sixt-photo > img {
+  position: absolute; left: 0; right: 0; bottom: 24px; width: 100%; height: calc(100% - 24px);
+  object-fit: cover; object-position: 46% 100%; display: block;
 }
-.hero-sixt-text { position: absolute; left: auto; right: 46px; top: 72px; bottom: auto; z-index: 2; color: #fff; max-width: 560px; }
+.hero-sixt-photo::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(5,11,22,.78) 0%, rgba(5,11,22,.45) 18%, rgba(5,11,22,.05) 42%, rgba(5,11,22,0) 60%),
+    linear-gradient(270deg, rgba(5,11,22,.72) 0%, rgba(5,11,22,.42) 34%, rgba(5,11,22,.05) 62%);
+}
+
+.hero-sixt-head { position: absolute; top: 0; left: 0; right: 0; z-index: 3; padding: 22px 40px 0 110px; color: #fff; background: transparent; }
 .hero-sixt-kicker {
   text-transform: uppercase; letter-spacing: .12em; font-size: 12px;
-  color: #ffc2c8; margin: 0 0 10px; font-weight: 700; text-shadow: 0 1px 8px rgba(0, 0, 0, .6);
+  color: #ffc2c8; margin: 0 0 10px; font-weight: 700;
 }
-.hero-sixt-text h1 {
-  text-shadow: 0 2px 14px rgba(0, 0, 0, .55);
-  font-size: clamp(28px, 3.6vw, 52px); line-height: 1.06; margin: 0 0 12px;
-  text-transform: uppercase; letter-spacing: -.01em; max-width: 22ch;
+.hero-sixt-head h1 .h1-l2 { display: inline-block; margin-left: 4.6em; }
+.hero-sixt-head h1 {
+  font-size: clamp(26px, 3.4vw, 44px); line-height: 1.06; margin: 0;
+  text-transform: uppercase; letter-spacing: -.01em; max-width: 78%; text-shadow: 0 2px 18px rgba(0,0,0,.55);
 }
-.hero-sixt-lede { color: #e6edf6; font-size: 17px; max-width: 62ch; margin: 0 0 18px;
-  text-shadow: 0 1px 10px rgba(0, 0, 0, .60); }
-.hero-sixt-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-.btn-pill { border-radius: 999px; padding: 14px 30px; font-size: 16px; }
-.hero-sixt-phone {
-  color: #fff; font-weight: 800; font-size: 18px; text-decoration: none;
-  border-bottom: 2px solid rgba(255,255,255,.45); padding-bottom: 2px;
+.hero-sixt-photo > .hero-quiz {
+  position: absolute; right: 26px; bottom: 56px; top: auto; z-index: 3;
+  margin: 0; max-width: 520px;
 }
-.hero-sixt-facts { color: #dfe7f1; font-size: 14px; margin: 14px 0 0; text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
-.hero-sixt-facts b { color: #fff; }
 
 @media (max-width: 900px) {
-  .hero-sixt { padding: 16px 0 20px; }
-  .hero-sixt-media { background: #0d2145; }
-  .hero-sixt-media img { height: 250px; object-position: 30% 45%; border-radius: 14px 14px 0 0; }
-  .hero-sixt-media::after { display: none; }
-  .hero-sixt-text { position: static; padding: 18px 16px 20px; max-width: calc(100% - 36px); }
-  .hero-sixt-text h1 {
-  text-shadow: 0 2px 14px rgba(0, 0, 0, .55); font-size: 26px; max-width: none; }
-  .hero-sixt-lede { font-size: 15px; margin-bottom: 14px; }
-  .btn-pill { padding: 13px 24px; }
-  .hero-sixt-phone { font-size: 16px; }
+  .hero-sixt { padding: 14px 0 18px; }
+  .hero-sixt-media { border-radius: 14px; }
+  .hero-sixt-photo { height: auto; }
+  .hero-sixt-photo > img { position: static; height: 240px; object-position: 40% 100%; transform: none; }
+  .hero-sixt-photo::after { display: none; }
+  .hero-sixt-head { position: static; padding: 14px 16px 12px; background: transparent; }
+  .hero-sixt-head h1 { font-size: 24px; line-height: 1.1; max-width: none; }
+  .hero-sixt-kicker { font-size: 11px; margin-bottom: 6px; }
+  .hero-sixt-photo > .hero-quiz {
+    position: static; margin: 14px 12px 14px; max-width: none;
+  }
 }
 
 /* полоса быстрой записи под первым экраном */
@@ -52,17 +54,17 @@
   flex-wrap: wrap;
 }
 .hero-strip-title { margin: 0; font-weight: 700; font-size: 17px; color: #0b1b3a; max-width: 46ch; }
-.hero-strip-form { display: flex; align-items: center; gap: 10px; flex: 1 1 380px; }
+.hero-strip-form { display: flex; align-items: center; gap: 10px; flex: 1 1 380px; flex-wrap: wrap; }
 .hero-strip-label {
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip-path: inset(50%); white-space: nowrap;
 }
 .hero-strip-form input {
-  flex: 1 1 auto; min-width: 180px; height: 48px; border-radius: 10px;
+  flex: 1 1 220px; min-width: 180px; height: 48px; border-radius: 10px;
   border: 1px solid #c9d3e0; padding: 0 14px; font-size: 16px; color: #101828;
 }
 .hero-strip-form input:focus { outline: 3px solid rgba(208, 2, 27, .35); outline-offset: 1px; }
-.hero-strip-form .btn { height: 48px; padding: 0 28px; border-radius: 10px; white-space: nowrap; }
+.hero-strip-form .btn { height: 48px; padding: 0 28px; border-radius: 10px; white-space: nowrap; flex: 0 0 auto; }
 
 @media (max-width: 900px) {
   .hero-strip { margin-top: -18px; padding-bottom: 22px; }
@@ -78,3 +80,4 @@
   .hero-strip-form input { width: 100%; }
   .hero-strip-form .btn { width: 100%; }
 }
+

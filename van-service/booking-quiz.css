@@ -1,0 +1,104 @@
+/* Блок записи — в стиле квиза первого экрана: тёмная карточка, поля-плитки, красный CTA */
+
+#booking .form {
+  padding: 20px;
+  gap: 14px;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 16px;
+  box-shadow: none;
+  color: #fff;
+  align-content: start;
+}
+
+#booking .form .field { gap: 6px; }
+
+#booking .form .field > label {
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #dfe8f4;
+}
+
+#booking .form input,
+#booking .form select,
+#booking .form textarea {
+  padding: 12px 14px;
+  background: rgba(0, 0, 0, .16);
+  border: 1.5px solid rgba(255, 255, 255, .14);
+  border-radius: 12px;
+  color: #fff;
+  font-size: 15px;
+}
+
+#booking .form input::placeholder,
+#booking .form textarea::placeholder { color: #9fb0c4; }
+
+#booking .form input:hover,
+#booking .form select:hover,
+#booking .form textarea:hover { border-color: rgba(255, 255, 255, .32); }
+
+#booking .form input:focus,
+#booking .form select:focus,
+#booking .form textarea:focus {
+  border-color: #e5484d;
+  outline: 3px solid rgba(229, 72, 77, .28);
+  outline-offset: 1px;
+}
+
+#booking .form select option {
+  color: #0b1420;
+  background: #fff;
+}
+
+#booking .form .hint {
+  font-size: 12.5px;
+  color: #9fb0c4;
+}
+
+#booking .form .consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14px;
+  font-weight: 500;
+  color: #cfdae8;
+}
+
+#booking .form .consent input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  padding: 0;
+  flex: none;
+  border-radius: 4px;
+  accent-color: #d0021b;
+}
+
+#booking .form .consent a { color: #ffb0b6; }
+
+#booking .form .btn {
+  width: 100%;
+  justify-content: center;
+  padding: 15px 16px;
+  background: #d0021b;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: none;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+#booking .form .btn:hover {
+  background: #b00116;
+  transform: none;
+  box-shadow: none;
+}
+
+#booking .form .btn-morph.is-done { background: #14804a; }
+
+#booking .form .btn-morph-bar { background: rgba(255, 255, 255, .35); }
+
+@media (max-width: 900px) {
+  #booking .form { padding: 16px; gap: 12px; }
+}

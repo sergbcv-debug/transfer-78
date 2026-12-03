@@ -35,17 +35,27 @@
     submit.setAttribute('aria-disabled', on ? 'true' : 'false');
   }
 
+  // Progress Morph → Success Transition: полоса, затем галочка
+  function morph(state) {
+    if (!submit) return;
+    submit.classList.toggle('is-loading', state === 'loading');
+    submit.classList.toggle('is-done', state === 'done');
+    submit.setAttribute('aria-busy', state === 'loading' ? 'true' : 'false');
+  }
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (busy) return;
 
     var nameEl = form.elements['name'];
     var phoneEl = form.elements['phone'];
+    var consentEl = form.elements['consent'];
     var name = nameEl.value.trim();
     var phone = phoneEl.value.trim();
 
     markInvalid(nameEl, false);
     markInvalid(phoneEl, false);
+    if (consentEl) consentEl.removeAttribute('aria-invalid');
 
     if (name.length < 2) {
       setStatus('Напишите, как к вам обращаться.', 'err');
@@ -59,9 +69,25 @@
       phoneEl.focus();
       return;
     }
+    if (consentEl && !consentEl.checked) {
+      setStatus('Отметьте согласие на обработку персональных данных — без него заявку принять нельзя.', 'err');
+      consentEl.setAttribute('aria-invalid', 'true');
+      consentEl.focus();
+      return;
+    }
 
     form.reset();
-    setStatus('Демо-режим: заявка не отправляется — форма работает на сайте клиента.', 'ok');
+    lock(true);
+    morph('loading');
+    setStatus('Отправляем…', 'ok');
+    setTimeout(function () {
+      morph('done');
+      setStatus('Демо-режим: заявка не отправляется — форма работает на сайте клиента.', 'ok');
+      setTimeout(function () {
+        morph('idle');
+        lock(false);
+      }, 2200);
+    }, 700);
     return;
 
     fetch('/api/zayavka', {

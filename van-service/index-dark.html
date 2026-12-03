@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://sergbcv-debug.github.io/transfer-78/van-service/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ВАН-СЕРВИС">
+<meta property="og:title" content="Ремонт микроавтобусов в Санкт-Петербурге — ВАН-СЕРВИС">
+<meta property="og:description" content="Ремонт микроавтобусов и лёгких грузовиков: Fiat Ducato, Ford Transit, Mercedes Sprinter, Renault Master и другие. Расчёт стоимости и запись.">
+<meta property="og:url" content="https://sergbcv-debug.github.io/transfer-78/van-service/">
+<meta property="og:image" content="https://sergbcv-debug.github.io/transfer-78/van-service/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <title>Ремонт микроавтобусов — ВАН-СЕРВИС, Санкт-Петербург</title>
 <meta name="description" content="Демонстрационный лендинг автосервиса: ремонт микроавтобусов Fiat Ducato, Ford Transit, Mercedes Sprinter, Renault Master, ГАЗ Газель. Бренд вымышлен.">
 <link rel="stylesheet" href="styles.css">
@@ -12,6 +24,33 @@
 <link rel="stylesheet" href="layout-photo-card.css">
 <link rel="stylesheet" href="layout-sixt.css?v=20261129">
 <link rel="stylesheet" href="themes/dark-page.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "ВАН-СЕРВИС",
+  "description": "Ремонт микроавтобусов и лёгких грузовиков в Санкт-Петербурге: 8 марок, калькулятор стоимости, запись на ремонт.",
+  "url": "https://sergbcv-debug.github.io/transfer-78/van-service/",
+  "image": "https://sergbcv-debug.github.io/transfer-78/van-service/og-cover.jpg",
+  "telephone": "+7-921-959-18-06",
+  "priceRange": "от 2 000 ₽",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "пр. Примерный, 40",
+    "addressLocality": "Санкт-Петербург",
+    "addressCountry": "RU"
+  },
+  "areaServed": { "@type": "City", "name": "Санкт-Петербург" },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "09:00",
+      "closes": "19:00"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#top">К основному содержимому</a>
@@ -61,11 +100,11 @@
       <div class="hero-strip-inner">
         <p class="hero-strip-title">Оставьте телефон — перезвоним за 15 минут
           и назовём точное время приезда</p>
-        <form class="hero-strip-form" novalidate>
+        <form class="hero-strip-form">
           <label class="hero-strip-label" for="strip-phone">Телефон</label>
           <input id="strip-phone" name="phone" type="tel" inputmode="tel"
                  placeholder="+7 (___) ___-__-__" autocomplete="tel">
-          <button class="btn" type="submit">Жду звонка</button>
+          <button class="btn" type="submit">Продолжить</button>
         </form>
       </div>
     </div>
@@ -84,7 +123,7 @@
 <!-- услуги: каталог с ценами и сроком -->
   <section id="services" class="section" aria-labelledby="services-title">
     <div class="wrap">
-      <h2 id="services-title">Услуги и цены</h2>
+      <h2 id="services-title">Цены на ремонт микроавтобусов в Санкт-Петербурге</h2>
       <p class="section-lede">Шесть направлений с ориентировочной ценой. Итог зависит от модели
         и состояния машины — называем после осмотра, до начала работ.</p>
       <ul class="service-list">
@@ -252,9 +291,18 @@
           <textarea id="comment" name="comment" rows="3" placeholder="Что беспокоит и когда удобно приехать"></textarea>
         </div>
         <div class="field field-wide">
-          <button class="btn" type="submit" id="submit">Отправить заявку</button>
-          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных
-            данных для связи по заявке.</p>
+          <label class="consent">
+            <input id="consent" name="consent" type="checkbox" required>
+            <span>Даю согласие на обработку персональных данных для обработки заявки
+              и связи со мной. <a href="privacy.html">Политика обработки персональных данных</a></span>
+          </label>
+          <button class="btn btn-morph" type="submit" id="submit">
+            <span class="btn-morph-label">Отправить заявку</span>
+            <span class="btn-morph-bar" aria-hidden="true"></span>
+            <svg class="btn-morph-check" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+              <path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
         </div>
         <p class="form-status" id="status" role="status" aria-live="polite"></p>
       </form>
@@ -266,6 +314,7 @@
   <div class="wrap footer-inner">
     <p>© 2026 ВАН-СЕРВИС. Демонстрационный проект: бренд, адрес и контакты вымышлены.</p>
     <p class="credits">Фото цеха — Unsplash (Kato Blackmore, Dextar Studio). Остальные изображения — демонстрационные.</p>
+    <p class="credits"><a href="privacy.html">Политика обработки персональных данных</a></p>
   </div>
 </footer>
 

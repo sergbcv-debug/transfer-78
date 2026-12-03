@@ -1,0 +1,231 @@
+/* Квиз: шаг 2 — направления, шаг 3 — работы, шаг 4 — заявка */
+
+.hq-step2,
+.hq-works,
+.hq-cart {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.hq-step2[hidden],
+.hq-works[hidden],
+.hq-cart[hidden],
+.hq-grid[hidden] { display: none; }
+
+.hq-back {
+  align-self: flex-start;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: #9fb0c4;
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .03em;
+  cursor: pointer;
+}
+
+.hq-back:hover { color: #fff; }
+
+.hq-back:focus-visible {
+  outline: 2px solid #e5484d;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.hq-cats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.hq-cat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px;
+  text-align: left;
+  border: 1.5px solid rgba(255, 255, 255, .16);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .05);
+  color: #fff;
+  font-family: "Manrope", system-ui, sans-serif;
+  cursor: pointer;
+  transition: border-color .14s, background-color .14s;
+}
+
+.hq-cat b { font-size: 13.5px; font-weight: 700; line-height: 1.2; }
+.hq-cat small { font-size: 10.5px; color: #9fb0c4; line-height: 1.25; }
+
+.hq-cat:hover {
+  border-color: rgba(255, 255, 255, .42);
+  background: rgba(255, 255, 255, .08);
+}
+
+.hq-cat:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, .55);
+  outline-offset: 2px;
+}
+
+/* шаг 3: работы направления */
+.hq-works-title {
+  margin: 0;
+  font-family: "Unbounded", "Manrope", system-ui, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #fff;
+}
+
+.hq-works-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.hq-works-list::-webkit-scrollbar { width: 6px; }
+.hq-works-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, .22);
+  border-radius: 3px;
+}
+
+.hq-work {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 11px;
+  border: 1.5px solid rgba(255, 255, 255, .14);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .04);
+  cursor: pointer;
+  transition: border-color .14s, background-color .14s;
+}
+
+.hq-work:hover { border-color: rgba(255, 255, 255, .36); }
+
+.hq-work:has(input:checked) {
+  border-color: #e5484d;
+  background: rgba(229, 72, 77, .16);
+}
+
+.hq-work:has(input:focus-visible) {
+  outline: 3px solid rgba(255, 255, 255, .5);
+  outline-offset: 2px;
+}
+
+.hq-work input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #d0021b;
+  flex: none;
+}
+
+.hq-work:has(input:disabled) { opacity: .5; cursor: default; }
+
+.hq-work-name {
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: #eef3fa;
+}
+
+.hq-work-price {
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #fff;
+}
+
+.hq-works-empty {
+  margin: 0;
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 12.5px;
+  color: #9fb0c4;
+}
+
+.hq-add {
+  justify-content: center;
+  width: 100%;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 12px;
+  background: #d0021b;
+  color: #fff;
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 13.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.hq-add:hover { background: #b00116; }
+.hq-add:disabled { background: rgba(255, 255, 255, .12); color: #9fb0c4; cursor: default; }
+
+.hq-add:focus-visible,
+.hq-more:focus-visible,
+.hq-go:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, .55);
+  outline-offset: 2px;
+}
+
+/* шаг 4: заявка */
+.hq-cart-text {
+  margin: 0;
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #fff;
+}
+
+.hq-cart-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.hq-more {
+  flex: 1 1 auto;
+  padding: 12px 14px;
+  border: 1.5px solid rgba(255, 255, 255, .24);
+  border-radius: 12px;
+  background: transparent;
+  color: #fff;
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hq-more:hover { border-color: rgba(255, 255, 255, .5); }
+
+.hq-go {
+  flex: 1 1 auto;
+  justify-content: center;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #d0021b;
+  color: #fff;
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  text-align: center;
+}
+
+.hq-go:hover { background: #b00116; }
+
+@media (max-width: 560px) {
+  .hq-cats { gap: 6px; }
+  .hq-cat { padding: 10px; }
+  .hq-cat b { font-size: 12.5px; }
+  .hq-works-list { max-height: 260px; }
+}

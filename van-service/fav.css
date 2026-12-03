@@ -1,0 +1,74 @@
+/* Кнопка «В избранное» в шапке: подсказка про закладки */
+
+.header-fav-wrap { position: relative; }
+
+.header-fav {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 999px;
+  background: transparent;
+  color: #e7eef8;
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color .15s, color .15s;
+}
+
+.header-fav svg { width: 15px; height: 15px; flex: none; }
+
+.header-fav:hover { border-color: #ff9296; color: #fff; }
+
+.header-fav:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, .5);
+  outline-offset: 2px;
+}
+
+.header-fav.is-done { border-color: #ff9296; color: #ff9296; }
+
+.header-fav-hint {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 20;
+  width: max-content;
+  max-width: 260px;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 10px;
+  background: #16233a;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .45);
+  color: #e7eef8;
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.header-fav-hint[hidden] { display: none; }
+
+.header-fav-hint kbd {
+  padding: 1px 5px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, .08);
+  font: inherit;
+  font-size: 11.5px;
+}
+
+@media (max-width: 900px) {
+  .header-fav { padding: 7px 10px; }
+  .header-fav span { display: none; }
+  .header-fav svg { width: 16px; height: 16px; }
+  .header-fav-hint {
+    position: fixed;
+    top: 62px;
+    right: 12px;
+    left: 12px;
+    width: auto;
+    max-width: none;
+  }
+}

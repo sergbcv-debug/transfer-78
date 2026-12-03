@@ -3,14 +3,14 @@
   if (!img) return;
 
   var shots = [
-    { src: 'assets/photos/hero-transit.jpg', alt: 'Синий микроавтобус в тёмной студии' },
-    { src: 'assets/photos/hero-sprinter.jpg', alt: 'Чёрный Mercedes Sprinter в тёмной студии' },
-    { src: 'assets/photos/hero-master.jpg', alt: 'Красный Renault Master в тёмной студии' },
-    { src: 'assets/photos/hero-jumper.jpg', alt: 'Белый Citroen Jumper в тёмной студии' },
-    { src: 'assets/photos/hero-boxer.jpg', alt: 'Белый Peugeot Boxer в тёмной студии' },
-    { src: 'assets/photos/hero-iveco.jpg', alt: 'Белый IVECO Daily в тёмной студии' },
-    { src: 'assets/photos/hero-ducato.jpg', alt: 'Бордовый Fiat Ducato в тёмной студии' },
-    { src: 'assets/photos/hero-gazelle.jpg', alt: 'Белая ГАЗ Газель в тёмной студии' }
+    { src: 'assets/photos/hero-transit.webp?v=20261203d', alt: 'Синий микроавтобус в тёмной студии' },
+    { src: 'assets/photos/hero-sprinter.webp?v=20261203d', alt: 'Чёрный Mercedes Sprinter в тёмной студии' },
+    { src: 'assets/photos/hero-master.webp?v=20261203d', alt: 'Красный Renault Master в тёмной студии' },
+    { src: 'assets/photos/hero-jumper.webp?v=20261203d', alt: 'Белый Citroen Jumper в тёмной студии' },
+    { src: 'assets/photos/hero-boxer.webp?v=20261203d', alt: 'Белый Peugeot Boxer в тёмной студии' },
+    { src: 'assets/photos/hero-iveco.webp?v=20261203d', alt: 'Белый IVECO Daily в тёмной студии' },
+    { src: 'assets/photos/hero-ducato.webp?v=20261203d', alt: 'Бордовый Fiat Ducato в тёмной студии' },
+    { src: 'assets/photos/hero-gazelle.webp?v=20261203d', alt: 'Белая ГАЗ Газель в тёмной студии' }
   ];
 
   var i = 0;

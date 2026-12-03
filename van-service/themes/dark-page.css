@@ -8,6 +8,7 @@
   --page-text: #ffffff;
   --page-muted: #c9d4e2;
   --page-line: rgba(255, 255, 255, .12);
+  --link-soft: #ffb0b6;      /* из DESIGN.md, тёмная тема: контраст 5,0 */
 }
 
 html { background: var(--page-bg); }
@@ -95,3 +96,4 @@ body {
 
 /* подписи к фото: в layout-photo-card.css стоит color с !important */
 .photo-grid .photo-credit { color: #cbd6e4 !important; }
+.site-footer a { color: var(--link-soft, #ffb0b6); }
