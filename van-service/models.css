@@ -45,7 +45,7 @@
   font: inherit;
   font-size: 14px;
   font-weight: 600;
-  color: #ffb0b6;
+  color: var(--link-soft);
   cursor: pointer;
 }
 

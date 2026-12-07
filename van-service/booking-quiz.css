@@ -75,7 +75,7 @@
   accent-color: #d0021b;
 }
 
-#booking .form .consent a { color: #ffb0b6; }
+#booking .form .consent a { color: var(--link-soft); }
 
 #booking .form .btn {
   width: 100%;
