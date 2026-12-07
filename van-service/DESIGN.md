@@ -76,11 +76,11 @@ lede   19px, max-width 42ch
 
 | Что | Значение | Где |
 |---|---|---|
-| фон страницы | `linear-gradient(180deg, #3b465c 0%, #4a576f 55%, #5c6a84 100%)` + `radial-gradient` света на полу `rgba(120,137,167,.15)` внизу по центру | `body`, `background-attachment: fixed` |
+| фон страницы | `linear-gradient(180deg, #3b465c 0%, #4a576f 55%, #5c6a84 100%)` + `radial-gradient` света на полу `rgba(120,137,167,.05)` внизу по центру | `body`, `background-attachment: fixed` |
 | секции | прозрачные; чередование `rgba(0,0,0,.16)`, тёмный блок `rgba(0,0,0,.3)` | `.section`, `.section-alt`, `.section-dark` |
 | карточки | `rgba(255,255,255,.055)` + граница `rgba(255,255,255,.16)` | `.model`, `.features li`, `.photo-grid li`, `.table-wrap`, `.form` |
 | текст | `#ffffff`, вторичный `#eef3f9` (07.12.2026: контраст 4,56:1 на светлом конце градиента; прежний `#c7d2e2` давал 2,8–3,6:1) | `--page-text`, `--page-muted` |
-| ссылки и `.hl` | `#ffb0b6` (контраст 5,0 на фоне секции) | `a`, `.hl` |
+| ссылки и `.hl` | `#ffe0e2` (контраст 5,75 на фоне секции) | `a`, `.hl` |
 | шапка | `rgba(41,50,66,.82)` + `backdrop-filter: blur(10px)` | `.site-header` |
 | подвал | `#2a3342` | `.site-footer` |
 | полоса преимуществ | `rgba(0,0,0,.22)` (было почти чёрное `#0b1b3a`) | `.trust-strip` |

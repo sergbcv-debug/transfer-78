@@ -10,7 +10,7 @@
   --page-text: #ffffff;
   --page-muted: #eef3f9;
   --page-line: rgba(255, 255, 255, .16);
-  --link-soft: #ffb0b6;        /* акцент для текста на тёмном: контраст 5,0 */
+  --link-soft: #ffe0e2;        /* акцент для текста на тёмном: контраст 5,75 */
   --accent: #d0021b;           /* акцент темы — красный квиза, оранжевого нет */
   --accent-dark: #b00116;
   --accent-soft: #ffc2c8;
@@ -22,7 +22,7 @@ html {
 
 body {
   background:
-    radial-gradient(120% 70% at 50% 82%, rgba(120, 137, 167, .15) 0%, rgba(120, 137, 167, 0) 62%),
+    radial-gradient(120% 70% at 50% 82%, rgba(120, 137, 167, .05) 0%, rgba(120, 137, 167, 0) 62%),
     linear-gradient(180deg, #3b465c 0%, #4a576f 55%, #5c6a84 100%);
   background-attachment: fixed;
   background-repeat: no-repeat;
