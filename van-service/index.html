@@ -22,21 +22,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261203a">
+<link rel="stylesheet" href="styles.css?v=20261207a">
   <link rel="stylesheet" href="rounding.css">
-<link rel="stylesheet" href="themes/premium.css">
+<link rel="stylesheet" href="themes/premium.css?v=20261207a">
 <link rel="stylesheet" href="layout-photo-card.css">
-<link rel="stylesheet" href="layout-sixt.css?v=20261203e">
-<link rel="stylesheet" href="hero-quiz.css?v=20261203i">
-<link rel="stylesheet" href="services-table.css?v=20261203a">
+<link rel="stylesheet" href="layout-sixt.css?v=20261207e">
+<link rel="stylesheet" href="hero-quiz.css?v=20261207i">
+<link rel="stylesheet" href="services-table.css?v=20261207a">
 <link rel="stylesheet" href="themes/dark-page.css">
-<link rel="stylesheet" href="themes/studio.css?v=20261203c">
-<link rel="stylesheet" href="booking-quiz.css?v=20261203a">
-<link rel="stylesheet" href="models.css?v=20261203a">
-<link rel="stylesheet" href="reviews.css?v=20261203a">
-<link rel="stylesheet" href="works.css?v=20261203a">
-<link rel="stylesheet" href="quiz-step2.css?v=20261203a">
-<link rel="stylesheet" href="fav.css?v=20261203a">
+<link rel="stylesheet" href="themes/studio.css?v=20261207c">
+<link rel="stylesheet" href="booking-quiz.css?v=20261207a">
+<link rel="stylesheet" href="models.css?v=20261207a">
+<link rel="stylesheet" href="reviews.css?v=20261207a">
+<link rel="stylesheet" href="works.css?v=20261207a">
+<link rel="stylesheet" href="quiz-step2.css?v=20261207a">
+<link rel="stylesheet" href="fav.css?v=20261207a">
 <link rel="stylesheet" href="hero-motion.css?v=20261201c">
 <script type="application/ld+json">
 {
@@ -147,10 +147,7 @@
                alt="Синий микроавтобус в тёмной студии">
           <script src="hero-rotate.js"></script>
           <div class="hero-quiz" role="group" aria-labelledby="hq-title">
-            <div class="hq-top">
-              <span class="hq-step">Шаг 1 из 4</span>
-            </div>
-            <h2 class="hq-title" id="hq-title">Сколько стоит вернуть авто в рейс?</h2>
+            <h2 class="hq-title" id="hq-title"><span class="hq-step">Шаг 1 из 4</span>Сколько стоит вернуть авто в рейс?</h2>
             <p class="hq-sub">Выберите машину</p>
 
             <div class="hq-grid" role="radiogroup" aria-label="Марка автомобиля">
@@ -494,13 +491,21 @@
       <h2 id="models-title">С какими машинами работаем</h2>
       <p class="section-lede">Нажмите на автомобиль и увидите цены на все услуги по его ремонту. Если вашей модели нет в списке — позвоните: скорее всего, работали и с ней.</p>
       <ul class="models">
+        <!-- impeccable-disable-next-line cramped-padding: карточка без рамки, фото на прозрачном фоне -->
         <li class="model"><a class="model-link" href="#services" data-model="ducato" data-name="Fiat Ducato"><img src="assets/photos/card-ducato.webp" width="900" height="600" loading="lazy" alt="Fiat Ducato"><p>Fiat Ducato</p></a></li>
+        <!-- impeccable-disable-next-line cramped-padding -->
         <li class="model"><a class="model-link" href="#services" data-model="transit" data-name="Ford Transit"><img src="assets/photos/card-transit.webp" width="900" height="600" loading="lazy" alt="Ford Transit"><p>Ford Transit</p></a></li>
+        <!-- impeccable-disable-next-line cramped-padding -->
         <li class="model"><a class="model-link" href="#services" data-model="sprinter" data-name="Mercedes Sprinter"><img src="assets/photos/card-sprinter.webp" width="900" height="600" loading="lazy" alt="Mercedes-Benz Sprinter"><p>Mercedes Sprinter</p></a></li>
+        <!-- impeccable-disable-next-line cramped-padding -->
         <li class="model"><a class="model-link" href="#services" data-model="master" data-name="Renault Master"><img src="assets/photos/card-master.webp" width="900" height="600" loading="lazy" alt="Renault Master"><p>Renault Master</p></a></li>
+        <!-- impeccable-disable-next-line cramped-padding -->
         <li class="model"><a class="model-link" href="#services" data-model="boxer" data-name="Peugeot Boxer"><img src="assets/photos/card-boxer.webp?v=20261203d" width="900" height="600" loading="lazy" alt="Peugeot Boxer"><p>Peugeot Boxer</p></a></li>
+        <!-- impeccable-disable-next-line cramped-padding -->
         <li class="model"><a class="model-link" href="#services" data-model="iveco" data-name="IVECO Daily"><img src="assets/photos/card-iveco.webp?v=20261203d" width="900" height="600" loading="lazy" alt="IVECO Daily"><p>IVECO Daily</p></a></li>
+        <!-- impeccable-disable-next-line cramped-padding -->
         <li class="model"><a class="model-link" href="#services" data-model="boxer" data-name="Citroen Jumper"><img src="assets/photos/card-jumper.webp" width="900" height="600" loading="lazy" alt="Citroen Jumper"><p>Citroen Jumper</p></a></li>
+        <!-- impeccable-disable-next-line cramped-padding -->
         <li class="model"><a class="model-link" href="#services" data-model="gazelle" data-name="ГАЗ Газель"><img src="assets/photos/card-gazelle.webp" width="900" height="600" loading="lazy" alt="ГАЗ Газель"><p>ГАЗ Газель</p></a></li>
       </ul>
     </div>
@@ -606,7 +611,6 @@
   <section id="booking" class="section-dark" aria-labelledby="booking-title">
     <div class="wrap booking-grid">
       <div>
-        <p class="eyebrow eyebrow-light">Заявка</p>
         <h2 id="booking-title">Записаться на ремонт</h2>
         <p class="dark-lede">Оставьте телефон — перезвоним в рабочее время и согласуем время визита.</p>
         <dl class="contacts">
@@ -713,7 +717,7 @@
 <script src="assets/vendor/gsap.min.js"></script>
 <script src="assets/vendor/SplitText.min.js"></script>
 <script src="hero-title.js?v=20261130"></script>
-<script src="services-more.js?v=20261203a"></script>
+<script src="services-more.js?v=20261207a"></script>
 <script src="models-filter.js?v=20261203b"></script>
 <script src="quiz-steps.js?v=20261203h"></script>
 <script src="fav.js?v=20261203b"></script>

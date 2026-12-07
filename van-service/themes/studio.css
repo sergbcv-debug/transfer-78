@@ -8,7 +8,7 @@
   --page-bg-2: #333d51;
   --card-bg: rgba(255, 255, 255, .055);
   --page-text: #ffffff;
-  --page-muted: #c7d2e2;
+  --page-muted: #eef3f9;
   --page-line: rgba(255, 255, 255, .16);
   --link-soft: #ffb0b6;        /* акцент для текста на тёмном: контраст 5,0 */
   --accent: #d0021b;           /* акцент темы — красный квиза, оранжевого нет */
@@ -22,7 +22,7 @@ html {
 
 body {
   background:
-    radial-gradient(120% 70% at 50% 82%, rgba(120, 137, 167, .55) 0%, rgba(120, 137, 167, 0) 62%),
+    radial-gradient(120% 70% at 50% 82%, rgba(120, 137, 167, .15) 0%, rgba(120, 137, 167, 0) 62%),
     linear-gradient(180deg, #3b465c 0%, #4a576f 55%, #5c6a84 100%);
   background-attachment: fixed;
   background-repeat: no-repeat;
@@ -115,6 +115,10 @@ a,
 
 /* полоса преимуществ: раньше был почти чёрный #0b1b3a, не из палитры снимка */
 .trust-strip { background: rgba(0, 0, 0, .22); }
+
+/* кнопки: убираем красное свечение из premium.css, оставляем печатную тень */
+.btn:hover { box-shadow: 3px 3px 0 var(--ink); }
+.section-dark .btn:hover { box-shadow: 3px 3px 0 var(--accent-soft); }
 
 /* марки: без плашек, рамок и масок — у снимков прозрачный фон (card-*.webp) */
 .models .model {

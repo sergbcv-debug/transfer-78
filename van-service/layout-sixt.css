@@ -2,9 +2,9 @@
 .hero-sixt { background: #0b1b3a; padding: 22px 0 26px; }
 
 .hero-sixt-media {
-  position: relative; border-radius: 18px; overflow: hidden; background: #293241;
+  position: relative; border-radius: 18px; overflow: hidden; background: transparent;
 }
-.hero-sixt-photo { position: relative; height: 700px; overflow: hidden; }
+.hero-sixt-photo { position: relative; height: 700px; overflow: hidden; background: #293241; }
 .hero-sixt-photo > img {
   position: absolute; left: 0; right: 0; bottom: 24px; width: 100%; height: calc(100% - 24px);
   object-fit: cover; object-position: 20% 100%; display: block;

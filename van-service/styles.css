@@ -47,7 +47,7 @@ a:hover { color: var(--accent-dark); }
   position: absolute; left: -9999px; top: 0; padding: 12px 18px;
   background: var(--ink); color: #fff; z-index: 100; font-weight: 700;
 }
-.skip:focus { left: 0; color: #fff; }
+.skip:focus, .skip:hover { left: 0; color: #fff; }
 
 /* ---------- шапка ---------- */
 .site-header {
@@ -78,8 +78,8 @@ a:hover { color: var(--accent-dark); }
   cursor: pointer; transition: transform .12s ease, box-shadow .12s ease;
 }
 .btn:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; transform: translate(2px, 2px); box-shadow: 3px 3px 0 var(--ink); }
-.btn-ghost { background: transparent; color: var(--ink); border-color: var(--ink); box-shadow: 6px 6px 0 var(--accent); }
-.btn-ghost:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); box-shadow: 3px 3px 0 var(--accent); }
+.btn-ghost { background: transparent; color: var(--ink); border-color: var(--ink); box-shadow: 6px 6px 0 rgba(255, 255, 255, .18); }
+.btn-ghost:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); box-shadow: 3px 3px 0 rgba(255, 255, 255, .18); }
 .section-dark .btn { box-shadow: 6px 6px 0 var(--accent-soft); }
 
 /* ---------- первый экран ---------- */
@@ -200,7 +200,7 @@ a:hover { color: var(--accent-dark); }
 .model p { margin: 10px 0 6px; font-weight: 800; font-size: 16px; }
 
 /* таблица */
-.table-wrap { overflow-x: auto; border: 2px solid var(--ink); background: var(--white); }
+.table-wrap { overflow-x: auto; border: 2px solid var(--ink); background: var(--white); padding: 8px; }
 table { border-collapse: collapse; width: 100%; min-width: 540px; }
 caption { text-align: left; padding: 16px 18px 0; font-weight: 800; font-size: 16px; }
 th, td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--line); }
@@ -226,7 +226,7 @@ td { white-space: nowrap; font-weight: 800; }
 .dark-lede { color: #c6d2dc; max-width: 44ch; }
 .booking-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 46px; align-items: start; }
 .contacts { margin: 0; }
-.contacts dt { font-weight: 800; margin-top: 18px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #9fb0be; }
+.contacts dt { font-weight: 800; margin-top: 18px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #eef3f9; }
 .contacts dd { margin: 6px 0 0; font-size: 18px; font-weight: 700; color: #fff; }
 .contacts a { color: var(--accent-soft); }
 
