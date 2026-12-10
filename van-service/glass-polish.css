@@ -1,0 +1,43 @@
+/* Стеклянный блеск карточек — приёмы из референсов Liquid Glass Design
+   (проверено 10.12.2026, промпты: docs\references\glass-prompts.md).
+   Подключается последним, чтобы перебивать #booking .form из booking-quiz.css.
+
+   Что делает:
+   1) мягкий градиент внутри карточки: сверху rgba(255,255,255,.07) → к 46% в ноль;
+   2) верхняя кромка светлее остальных: border-top-color rgba(255,255,255,.28).
+
+   Почему не box-shadow: у формы и карточек уже есть свои тени
+   (styles.css: 12px 12px 0 rgba(194,65,12,.9)), inset-тень их затирает. */
+
+.model,
+.features li,
+.steps li,
+.photo-grid li,
+.table-wrap,
+.form,
+#booking .form,
+.hero-strip-inner,
+.slide {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 46%);
+  border-top-color: rgba(255, 255, 255, .28);
+}
+
+/* марки идут без плашек: у них прозрачный фон и свой снимок */
+.models .model,
+.models .model:hover {
+  background-image: none;
+  border-top-color: transparent;
+}
+
+/* клавиатурный фокус на всём интерактивном (10.12.2026): было только у кнопок */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
